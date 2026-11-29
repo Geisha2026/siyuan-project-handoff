@@ -29,7 +29,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/<you>/project-handoff.git
+git clone https://github.com/Geisha2026/siyuan-project-handoff.git
 ```
 
 | 客户端 | 放到 |
